@@ -1,8 +1,4 @@
 //	JOAO GABRIEL PEREGO;
-//	MATHEUS HENRIQUE APARECIDO MARTINS;
-// 	PAULO TARSO SMERDELL TOFANELI;
-//	VICTOR DE SOUZA MONTEIRO;
-
 #include <stdio.h>
 #include <conio2.h>
 #include <stdlib.h>
@@ -70,7 +66,7 @@ void MolduraInsta(int CI, int LI, int CF, int LF, int CorT, int CorF) // funcao 
 }
 
 
-int BuscaExaustiva(FILE * PtrArq, int chave) //UMA BUSCA EXAUSIVA CLASSICA ;BY-VMOM
+int BuscaExaustiva(FILE * PtrArq, int chave) //UMA BUSCA EXAUSIVA CLASSICA ;
 {
 	TPATIVIDADE Atividade;
 	
@@ -87,7 +83,7 @@ int BuscaExaustiva(FILE * PtrArq, int chave) //UMA BUSCA EXAUSIVA CLASSICA ;BY-V
 }
 
 
-void verifiarq(char nomearq[100]){		// VERIFICA SE O ARQUIVO JA EXISTE SE NAO CRIA ELE ;POR - JOAO GABRIEL PEREGO
+void verifiarq(char nomearq[100]){		// VERIFICA SE O ARQUIVO JA EXISTE SE NAO CRIA ELE ;
 	
 	FILE*ArqPessoa;	
 	
@@ -103,7 +99,7 @@ void verifiarq(char nomearq[100]){		// VERIFICA SE O ARQUIVO JA EXISTE SE NAO CR
 }
 
 
-void menu(char &op){			// isso aqui é o MENU INICIAL; POR - JOAO GABRIEL PEREGO
+void menu(char &op){			// isso aqui Ã© o MENU INICIAL; POR - JOAO GABRIEL PEREGO
 	
 	MolduraInsta(25,1,76,3,7,0);
 	gotoxy(31,2);
@@ -173,7 +169,7 @@ if (achou == 1) {
 }
 
 
-void inserirordenado(FILE*ArqPessoa){		//isso aqui é uma ordenação da struct TPPESSOA, pra ja inserir ordenado; POR - JOAO GABRIEL PEREGO
+void inserirordenado(FILE*ArqPessoa){		//isso aqui Ã© uma ordenaÃ§Ã£o da struct TPPESSOA, pra ja inserir ordenado; POR - JOAO GABRIEL PEREGO
 	
 	TPPESSOA aux1,aux2;
 	int final;
@@ -327,7 +323,7 @@ void cadpessoas(){		//cadastro basiquinho de pesssoas; POR - JOAO GABRIEL PEREGO
 }
 
 
-void exclusaologica(FILE*ArqPessoa,TPPESSOA aux,int pos){		//exclusão logica de pessoas; POR - JOAO GABRIEL PEREGO
+void exclusaologica(FILE*ArqPessoa,TPPESSOA aux,int pos){		//exclusÃ£o logica de pessoas; POR - JOAO GABRIEL PEREGO
 
 	system("cls");
 
@@ -585,7 +581,7 @@ void alterar(FILE*ArqPessoa,TPPESSOA aux,int pos){		// POR - JOAO GABRIEL PEREGO
 }
 
 
-void lerexibir(int op){		//função ler e exibir, ela mostra umas paradas; POR - JOAO GABRIEL PEREGO
+void lerexibir(int op){		//funÃ§Ã£o ler e exibir, ela mostra umas paradas; POR - JOAO GABRIEL PEREGO
 	
 	TPPESSOA aux;
 	
@@ -1149,7 +1145,7 @@ void menu1(){		//menu dos alunos POR - JOAO GABRIEL PEREGO
 }
 
 
-void cadatividades(void)		//CADASTRO DE ATIVIDADES - BY VMON;
+void cadatividades(void)		
 {		
 
 	TPATIVIDADE auxa;
@@ -1250,7 +1246,7 @@ void cadatividades(void)		//CADASTRO DE ATIVIDADES - BY VMON;
 }
 	
 
-void BuscaAtividades(void)		//BUSCAR ATIVIDADES - BY VMON
+void BuscaAtividades(void)		//BUSCAR ATIVIDADES - 
 {
 	TPATIVIDADE aux;
 	
@@ -1352,7 +1348,7 @@ void selecaodireta(FILE*PtrArq) {  //POR-JOAO GABRIEL PEREGO ;
     fflush(PtrArq);
 }
 
-void RelatorioAtividades(void)		//RELATORIO DE ATIVIDADES - BY VMON;
+void RelatorioAtividades(void)		//RELATORIO DE ATIVIDADES 
 {
 
 	TPATIVIDADE aux;
@@ -1433,7 +1429,7 @@ void RelatorioAtividades(void)		//RELATORIO DE ATIVIDADES - BY VMON;
 }
 
 
-void AlterarAtividade(void)		//ALTERAÇAO DE ATIVIDADES - BY VMON;
+void AlterarAtividade(void)		//ALTERAÃ‡AO DE ATIVIDADES - 
 {		
 
 	TPATIVIDADE aux;
@@ -1831,7 +1827,7 @@ void menu2(){		//POR - JOAO GABRIEL PEREGO E VMOM;
 	}while(op!=27);
 }
 
-int BuscaSequencialIndexadaTreino(FILE*arq,int chave_procurada) { //POR PAULO TARSO-MATHEUS HENRIQUE;
+int BuscaSequencialIndexadaTreino(FILE*arq,int chave_procurada) { 
     TPTABELA_INDICE tabela[500]; 
     TPTREINO aux;
     int cont = 0, i,posicao_encontrada = -1;
@@ -1980,7 +1976,7 @@ void cadtreinos(){
 }
 
 
-void RelatorioTreino() {   //POR-PAULO TARSO-MATHEUS HENRIQUE;
+void RelatorioTreino() {   
     TPPESSOA auxPessoa;
     TPTREINO auxTreino;
     TPATIVIDADE auxAtiv;
@@ -2128,7 +2124,7 @@ void RelatorioTreino() {   //POR-PAULO TARSO-MATHEUS HENRIQUE;
     system("cls");
 }
 
-void AlterarTreino() { //POR-PAULO TARSO-MATHEUS HENRIQUE;
+void AlterarTreino() { 
     TPTREINO aux;
     int pos;
     char op ;
